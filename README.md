@@ -147,3 +147,8 @@ MIT License — free to use, fork, and contribute.
 **Made with ❤️ for the AI engineering community.**
 
 *Last updated: July 2026*
+
+---
+
+> Maintained by [Salih Tutun, PhD](https://github.com/salihtutun) · [Cobsmind](https://cobsmind.com/en/) · [WashU Olin](https://olin.wustl.edu)
+
